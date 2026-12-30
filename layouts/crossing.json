@@ -1,0 +1,16 @@
+{
+  "name": "crossing",
+  "lines": ["main", "loop"],
+  "through_line": "main",
+  "tracks": {"main": "MT", "loop": "LT"},
+  "west": {
+    "approach": "AT", "zone": "WT", "home": "S1",
+    "points":     {"main": {"W": "N"}, "loop": {"W": "R"}},
+    "departures": {"main": "S5", "loop": "S6"}
+  },
+  "east": {
+    "approach": "BT", "zone": "ET", "home": "S2",
+    "points":     {"main": {"E": "N"}, "loop": {"E": "R"}},
+    "departures": {"main": "S3", "loop": "S4"}
+  }
+}

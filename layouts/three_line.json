@@ -1,0 +1,16 @@
+{
+  "name": "three_line",
+  "lines": ["main", "loop", "goods"],
+  "through_line": "main",
+  "tracks": {"main": "MT", "loop": "LT", "goods": "GT"},
+  "west": {
+    "approach": "AT", "zone": "WT", "home": "S1",
+    "points":     {"main": {"W1": "N"}, "loop": {"W1": "R", "W2": "N"}, "goods": {"W1": "R", "W2": "R"}},
+    "departures": {"main": "S6", "loop": "S7", "goods": "S8"}
+  },
+  "east": {
+    "approach": "BT", "zone": "ET", "home": "S2",
+    "points":     {"main": {"E1": "N"}, "loop": {"E1": "R", "E2": "N"}, "goods": {"E1": "R", "E2": "R"}},
+    "departures": {"main": "S3", "loop": "S4", "goods": "S5"}
+  }
+}
